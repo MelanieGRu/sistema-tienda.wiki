@@ -4,8 +4,8 @@ En esta sección se desplegara en forma de tarjetas todas las peticiones que se 
 >Pantalla Mis pedidos
 
 las tarjetas contendrán la siguiente información de las peticiones echas: 
--Fecha y hora en que se hizo la petición.
--Datos de usuario.
--Titulo de petición.
--Descripción de petición.
--Situación de la petición.
+- Fecha y hora en que se hizo la petición.
+- Datos de usuario.
+- Titulo de petición.
+- Descripción de petición.
+- Situación de la petición.
