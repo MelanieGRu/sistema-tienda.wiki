@@ -10,4 +10,4 @@ El sistema se encuentra divido en dos proyectos, el repositorio actual llamado �
 - Formato de tienda fácil de entender, útil para ordenar mas producto.
 - Apartado de carrito para tener un mejor manejo de elementos.
 - Comunicación entre administrador y usuario para complementar el inventario.
-- modificación de contraseñas de una manera sencilla.
+- Modificación de contraseñas de una manera sencilla.
