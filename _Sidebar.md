@@ -6,4 +6,5 @@
    * [Inicio](https://github.com/MelanieGRu/sistema-tienda/wiki/Inicio)
    * [Peticiones](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones)
         * [Como hacer una peticion](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones#como-hacer-una-petición)
+   * [Mis Pedidos](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-tienda/wiki/Contáctanos)
