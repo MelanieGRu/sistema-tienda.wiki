@@ -2,4 +2,4 @@ La primera sección que aparecerá será la pantalla de inicio, la cual esta con
 
 ![inicio1](https://user-images.githubusercontent.com/102711649/203240216-118d9bd2-d075-4bca-a6a6-270f807892a0.PNG)
 
-Pantalla de Inicio 1.1
+> Pantalla de Inicio 1.1
