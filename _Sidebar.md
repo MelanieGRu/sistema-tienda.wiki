@@ -9,4 +9,5 @@
    * [Mis Pedidos](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos)
         * [Pedido en espera](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos#pedido-en-espera)
         * [Pedido rechazado](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos#pedido-rechazado)
+        * [Pedido aceptado](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos#pedido-aceptado)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-tienda/wiki/Contáctanos)
