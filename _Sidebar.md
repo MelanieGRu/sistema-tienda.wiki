@@ -11,4 +11,5 @@
         * [Pedido rechazado](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos#pedido-rechazado)
         * [Pedido aceptado](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos#pedido-aceptado)
    * [Mi Cuenta](https://github.com/MelanieGRu/sistema-tienda/wiki/Mi-Cuenta)
+        * [Cambiar contraseña](https://github.com/MelanieGRu/sistema-tienda/wiki/Mi-Cuenta#cambiar-contraseña)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-tienda/wiki/Contáctanos)
