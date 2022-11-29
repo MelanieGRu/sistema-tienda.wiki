@@ -4,6 +4,7 @@
 * [Inicio de Sesión](https://github.com/MelanieGRu/sistema-tienda/wiki/Inicio-de-Sesión)
 * [Secciones](https://github.com/MelanieGRu/sistema-tienda/wiki/Secciones)
    * [Inicio](https://github.com/MelanieGRu/sistema-tienda/wiki/Inicio)
+   * [Productos](https://github.com/MelanieGRu/sistema-tienda/wiki/Productos)
    * [Peticiones](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones)
         * [Como hacer una peticion](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones#como-hacer-una-petición)
    * [Mis Pedidos](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos)
