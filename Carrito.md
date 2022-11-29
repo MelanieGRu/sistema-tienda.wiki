@@ -13,4 +13,11 @@ Dentro del carrito además de que se desplegaran los productos, tendrás la opci
 
 > Formato del carrito
 
+Una vez que se esta seguro de que el carrito esta completo, solo se tendrá que dar clic en el botón "Enviar pedido" al momento de terminar se desplegara una pantalla desplegable en forma de notificación para que sepas que el pedido se realizo con éxito. 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/204441365-e3410e8d-2b92-4c88-bccd-1341b554aeb0.png">
+</div>
+
+>Notificación 
 
