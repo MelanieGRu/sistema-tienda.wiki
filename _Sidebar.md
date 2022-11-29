@@ -6,6 +6,8 @@
    * [Inicio](https://github.com/MelanieGRu/sistema-tienda/wiki/Inicio)
    * [Productos](https://github.com/MelanieGRu/sistema-tienda/wiki/Productos)
         * [Formato](https://github.com/MelanieGRu/sistema-tienda/wiki/Productos#formato)
+   * [Carrito](https://github.com/MelanieGRu/sistema-tienda/wiki/Carrito)
+        * [Formato del carrito](https://github.com/MelanieGRu/sistema-tienda/wiki/Carrito#formato-del-carrito)
    * [Peticiones](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones)
         * [Como hacer una peticion](https://github.com/MelanieGRu/sistema-tienda/wiki/Peticiones#como-hacer-una-petición)
    * [Mis Pedidos](https://github.com/MelanieGRu/sistema-tienda/wiki/Mis-Pedidos)
@@ -15,3 +17,4 @@
    * [Mi Cuenta](https://github.com/MelanieGRu/sistema-tienda/wiki/Mi-Cuenta)
         * [Cambiar contraseña](https://github.com/MelanieGRu/sistema-tienda/wiki/Mi-Cuenta#cambiar-contraseña)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-tienda/wiki/Contáctanos)
+
